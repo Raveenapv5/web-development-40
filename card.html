@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Image Top, Description Bottom Card</title>
+  <style>
+    .card {
+      width: 350px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      border-radius: 16px;
+      font-family: Arial, sans-serif;
+      background: #fff;
+      padding: 16px;
+      margin: 30px auto;
+    }
+
+    .card-image-section {
+      border: 2px solid #ccc;
+      border-radius: 12px 12px 0 0;
+      overflow: hidden;
+      margin-bottom: 0;
+    }
+
+    .card-image-section img {
+      display: block;
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 12px 12px 0 0;
+    }
+
+    .card-description-section {
+      border: 2px solid #ccc;
+      border-radius: 0 0 12px 12px;
+      padding: 20px 12px;
+      margin-top: -2px;
+      background: #fafafa;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="card-image-section">
+      <img src="https://via.placeholder.com/350x180" alt="Card Image">
+    </div>
+    <div class="card-description-section">
+      <h2>Card Title</h2>
+      <p>This is a description for the card. The section below the image is bordered and styled separately for better visual distinction.</p>
+    </div>
+  </div>
+</body>
+</html>
